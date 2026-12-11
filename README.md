@@ -1,6 +1,4 @@
-# nlp-chunk-retrieval
-# nlp-chunk-retrieval
-# MNLP Retrieval
+# Semantic Chunk Retrieval
 
 Semantic chunk retrieval system built for the MNLP 2026 course homework.  
 Given a query, the system finds the most relevant text chunk from a set of candidates.
@@ -52,6 +50,8 @@ The goal is to rank the correct chunk as high as possible — evaluated with **H
 
 ---
 
+The MiniLM baseline has the highest reported Hit@1, Hit@3, and Hit@5 among the completed comparisons. The fine-tuning row is pending.
+
 ## Custom Implementations
 
 All core functions are implemented from scratch without relying on SentenceTransformer:
@@ -66,7 +66,9 @@ hit_at_k(similarities, answer_pos, k)        # evaluation metric
 
 ---
 
-## Project Structure
+## Reproducibility
+
+The public default branch contains this report. The notebook layout below describes the experiment files referenced by the project. Those notebooks are not on this branch, so the scores above are reported results and cannot be reproduced from this checkout alone.
 mnlp-retrieval/
 ├── baseline.ipynb          # Baseline models evaluation
 ├── finetune.ipynb          # InfoNCE fine-tuning + evaluation
@@ -75,7 +77,7 @@ mnlp-retrieval/
 
 ---
 
-## Requirements
+## Experiment dependencies
 torch
 transformers
 datasets
